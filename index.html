@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sugar Rush Studio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <!-- Header Part -->
+    <header>
+<nav class="navbar container">
+    <div class="logo">
+        <a href="#" class="logo-txt"> Sugar Rush Studio</a>
+    </div>
+    <ul class="navlist" id="navlist">
+        <li><a href="#home" class="nav-links">Home</a></li>
+        <li><a href="#About" class="nav-links">About</a></li>
+        <li><a href="#Menu" class="nav-links">Menu</a></li>
+        <li><a href="#Analyze" class="nav-links">Analyze Business</a></li>
+        <li> <a href="#Contact" class="nav-links">Contact</a></li>
+    </ul>
+    <div class="nav-icons">
+        <a href="#" class="icons-link"><i class="fa-solid fa-user"></i></a>
+        <a href="#" class="icons-link"><i class="fa-solid fa-shopping-cart"></i></a>
+    </div>
+    <div class="hamburger" id="hamburger">
+        <div class="burger"></div>
+        <div class="burger"></div>
+        <div class="burger"></div>
+    </div>
+</nav>
+    </header>
+    <section id="cake-recommendation" class="recommendation-section">
+    <h2>🍰 AI Cake Recommendation</h2>
+    <select id="occasion">
+        <option value="">Select Occasion</option>
+        <option>Birthday</option>
+        <option>Anniversary</option>
+        <option>Wedding</option>
+        <option>Baby Shower</option>
+        <option>Farewell</option>
+    </select>
+    <button onclick="recommendCake()">Get Recommendation ✨</button>
+    <div id="cakeResult" class="result-box"></div>
+</section>
+    <!-- Section Part -->
+    <main>
+        <section id="home">
+        <!-- Hero Section -->
+    <section class="hero-section container">
+        <div class="content">
+         <div class="watch">
+            <a href="#" class="icons-link">
+                <i class="fa-solid fa-cake-candles"></i>
+            </a>
+            <h3>Made with love</h3>
+         </div>
+            <h1>Sweet Moments Start Here!</h1>   
+            <p>Indulge in a world of sweetness and creativity at Sugar Rush Studio, where we craft delectable treats that ignite your taste buds and spark your imagination. From custom cakes to artisanal pastries, our studio is a haven for dessert lovers seeking a delightful escape into the realm of sugary delights.</p>
+        <div class="btn-container">
+            <button>Read More</button>
+            <button>Order Now</button>
+            </div>
+        </div>
+            <div class="image-container">
+        <img src="images/main.jpeg">
+                 </div>
+    </section>
+    </section>
+    <section id="Analyze">
+    <!--Ai Business Analyze-->
+    <div class="ai-container">
+        <button class="ai-btn" onclick="analyzeBusiness()">Analyze Business</button>
+        <div id="aiResult" class="ai-result"></div>
+         <div id="healthScore" class="health-score" style="display:none;">
+            <h3>Business Health Score</h3>
+        <div class="score-circle"><svg width="140" height="140">
+        <circle class="bg" cx="70" cy="70" r="55"></circle>
+        <circle class="progress" cx="70" cy="70" r="55"></circle></svg>
+    <div id="scoreText">0%</div>
+</div><p class="status">Status:Growing</p></div>
+        <div id="marketingCard" class="marketing-card" style="display:none;">
+    <h3>📈 AI Marketing Strategy</h3>
+    <div class="tip"><h4>Instagram</h4><p>Post 4 Reels every week and upload customer reviews.</p></div>
+    <div class="tip"> <h4>Sales</h4><p>Offer Buy 2 Cupcakes Get 1 Free on weekends.</p></div>
+    <div class="tip"><h4>Festival</h4><p>Create Raksha Bandhan and Birthday Combo Cakes.</p></div>
+    <div class="tip"><h4>Customer</h4><p>Give 10% discount to repeat customers.</p></div>
+</div>
+        </section>
+    <!-- Store Section -->
+    <section class="other-section container">
+        <div class="column-container">
+        <h2>Welcome To Our Store</h2>
+        <p>Explore our collection of delicious treats and custom cakes.</p>
+        <div class="card-container">
+            <div class="card">
+                <img class="card-img" src="images/cake.jpeg" alt=""><h4>Cake</h4>
+            </div>
+            <div class="card">
+                <img class="card-img" src="images/cupcake.jpeg" alt=""><h4>Cupcake</h4>
+            </div>
+             <div class="card">
+                <img class="card-img" src="images/jarcake.jpeg" alt=""> <h4>Jar Cake</h4>
+            </div>
+            <div class="card">
+                <img class="card-img" src="images/chocolate.jpeg" alt=""><h4>Chocolate</h4>
+            </div>
+        </div>
+        </section>
+        <section id="About">
+    <!--About Section-->
+<section class="other-section container">
+    <div class="row-container">
+        <div class="about-image">
+            <img src="images/bento cake.jpeg">
+        </div>
+        <div class="content">
+            <h2>About Us</h2>
+            <p>Welcome to Sugar Rush Studio, where every cake is crafted with creativity, passion, and the finest ingredients. We specialize in custom cakes, cupcakes, and desserts designed to make every celebration extra special. Whether it's a birthday, anniversary, wedding, or any special occasion, our goal is to turn your sweetest ideas into delicious reality.From elegant designs to fun themed creations, every order is made fresh with attention to detail and taste.</p>
+<button>Read More</button>
+        </div>
+    </div>
+    </section>
+    </section>
+    <section id="Menu">
+<!--Featured Food-->
+<section class="other-section container">
+    <div class="column-container">
+        <h2>Our Featured Food</h2>
+        <p>Discover our most loved creations, made fresh with passion and the finest ingredients. Whether you're craving a rich cake, a sweet dessert, or a special celebration treat, our featured foods are designed to bring joy to every bite. Taste the favorites that keep our customers coming back for more.</p>
+         <div class="card-container">
+            <div class="card">
+                <img class="card-img" src="images/pineapple cake.jpeg" alt=""><h4>PineappleCake<br>₹400</br></h4>
+            </div>
+            <div class="card">
+                <img class="card-img" src="images/chocolatecake.jpeg" alt=""><h4>Chocolatecake<br>₹450</br></h4>
+            </div>
+             <div class="card">
+                <img class="card-img" src="images/red velvet cake.jpeg" alt=""> <h4>Redvelvet<br>₹600</br></h4>
+            </div>
+            <div class="card">
+                <img class="card-img" src="images/butter.jpeg" alt=""><h4>Butterscotch<br>₹570</br></h4>
+            </div>
+        </div>
+         <div class="card-container">
+            <div class="card">
+                <img class="card-img" src="images/lotus.jpeg" alt=""><h4>LotusBiscoff<br>₹750</br></h4>
+            </div>
+            <div class="card">
+                <img class="card-img" src="images/black forest cake.jpeg" alt=""><h4>BlackForestcake<br>₹550</br></h4>
+            </div>
+             <div class="card">
+                <img class="card-img" src="images/vanilla cake.jpeg" alt=""> <h4>VanillaCake<br>₹350</br></h4>
+            </div>
+            <div class="card">
+                <img class="card-img" src="images/bura bliss chocolate.jpeg" alt=""><h4>Chocolate<br>₹8per pc.</br></h4>
+            </div>
+        </div>
+    </div>
+</section>
+</section>
+    <!--Review Section-->
+    <section class="other-section container">
+        <div class="column-container">
+            <h2>What Our Customers Says⭐⭐⭐⭐⭐</h2>
+            <p>Sweet words from our customers.</p>
+        </div>
+        <div class="review-container">
+            <div class="review-card">
+         <img class="review-img" src="images/emily.jpeg" alt="">
+         <p>Best cake ever! So fresh and beautiful.</p>
+         <h4>Priya</h4>
+        </div>
+             <div class="review-card">
+         <img class="review-img" src="images/joe.jpeg" alt="">
+         <p>The best cake i have ever tasted! The flavours were incridible and presentation was stunning.</p>
+         <h4>Rahul</h4>
+        </div>
+             <div class="review-card">
+         <img class="review-img" src="images/sarah.jpeg" alt="">
+         <p>Absolutely delicious! Every bite was amazing.</p>
+         <h4>Anjali</h4>
+        </div>
+    </div>
+    </section>
+</main>
+<section id="Contact">
+    <!-- Footer Part -->
+    <footer>
+    <div class="container">
+        <div class="footer-container">
+        <div class="footer-column">
+                <img src="images/logo.jpeg" alt="Logo" class="footer-logo">
+                <h2>Sugar Rush Studio</h2>
+                <p>Baked with love, decorated with creativity, and crafted to make every occasion special.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+                </div>
+            <div class="footer-column">
+                <h3>Menu</h3>
+                <a href="#">Cakes</a>
+                <a href="#">Cupcakes</a>
+                <a href="#">Jar Cakes</a>
+                <a href="#">Chocolates</a>
+                <a href="#">Brownies</a>
+            </div>
+            <div class="footer-column">
+                <h3>Services</h3>
+                <a href="#">Home Delivery</a>
+                <a href="#">Birthdays</a>
+                <a href="#">Events</a>
+            </div>
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>2394 3rd Floor Aravali Vihar</p>
+                <p>Sainik Colony</p>
+                <p>+91 7827910284</p>
+                <p>sugarrushstudio01@gmail.com</p>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">
+            © 2024 Sugar Rush Studio. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+</section>
+    <script src="main.js"></script>
+</body>
+</html>
